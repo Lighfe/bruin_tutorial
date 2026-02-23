@@ -1,0 +1,28 @@
+certifi==2026.1.4
+    # via requests
+charset-normalizer==3.4.4
+    # via requests
+idna==3.11
+    # via requests
+numpy==1.26.4
+    # via
+    #   pandas
+    #   pyarrow
+pandas==2.2.0
+    # via -r zoomcamp/pipeline/assets/ingestion/requirements.txt
+pyarrow==15.0.0
+    # via -r zoomcamp/pipeline/assets/ingestion/requirements.txt
+python-dateutil==2.8.2
+    # via
+    #   -r zoomcamp/pipeline/assets/ingestion/requirements.txt
+    #   pandas
+pytz==2025.2
+    # via pandas
+requests==2.31.0
+    # via -r zoomcamp/pipeline/assets/ingestion/requirements.txt
+six==1.17.0
+    # via python-dateutil
+tzdata==2025.3
+    # via pandas
+urllib3==2.6.3
+    # via requests
